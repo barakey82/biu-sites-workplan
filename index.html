@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ניתוח ותוכנית להתאמת אתרי בר-אילן למבנה הטכניון — תוכנית אסטרטגית מקיפה">
+    <title>ניתוח ותוכנית להתאמת אתרי בר-אילן למבנה הטכניון | אוניברסיטת בר-אילן</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpeg" href="images/main_symbol.jpg">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-logo">
+            <img src="images/main_symbol.jpg" alt="אוניברסיטת בר-אילן">
+        </div>
+        <div class="header-text">
+            <h1>ניתוח ותוכנית להתאמת אתרי בר-אילן למבנה הטכניון</h1>
+            <p class="subtitle">אוניברסיטת בר-אילן — תוכנית אסטרטגית לפיתוח תשתיות דיגיטליות</p>
+            <div class="meta-info">
+                <span class="meta-tag">✍️ Barak Reicher</span>
+<span class="meta-tag">📅 2026-03-02</span>
+<span class="meta-tag">🏷️ biu</span>
+<span class="meta-tag">🏷️ websites</span>
+<span class="meta-tag">🏷️ research_infra-structure</span>
+<span class="meta-tag">🏷️ technion</span>
+
+            </div>
+        </div>
+    </header>
+
+    <div class="page-wrapper">
+        <nav class="toc-panel" id="toc-panel">
+<h3>תוכן עניינים</h3>
+<ol>
+<li><a href="#חלק-א-ניתוח-אתרי-הטכניון" class="toc-h2">חלק א: ניתוח אתרי הטכניון</a></li>
+<li><a href="#1-אתר-Welcome2Technion-httpswelcome2technionacil" class="toc-h2">1. אתר Welcome2Technion (https://welcome2.technion.ac.il/)</a></li>
+<li><a href="#מבנה-היררכי" class="toc-h2">מבנה היררכי:</a></li>
+<li><a href="#מאפייני-האתר" class="toc-h2">מאפייני האתר:</a></li>
+<li><a href="#2-אתר-Technion-Research-Infrastructure-httpsritechnionacil" class="toc-h2">2. אתר Technion Research Infrastructure (https://ri.technion.ac.il/)</a></li>
+<li><a href="#מבנה-היררכי-1" class="toc-h2">מבנה היררכי:</a></li>
+<li><a href="#מאפייני-האתר-1" class="toc-h2">מאפייני האתר:</a></li>
+<li><a href="#חלק-ב-ניתוח-אתרי-בר-אילן-הרלוונטיים" class="toc-h2">חלק ב: ניתוח אתרי בר-אילן הרלוונטיים</a></li>
+<li><a href="#1-אתר-רשות-המחקר-httpsresearchbiuacilhe" class="toc-h2">1. אתר רשות המחקר (https://research.biu.ac.il/he)</a></li>
+<li><a href="#מבנה-תוכן" class="toc-h2">מבנה תוכן:</a></li>
+<li><a href="#2-אתר-מדע-ומחקר-httpswwwbiuacilscience-and-research" class="toc-h2">2. אתר מדע ומחקר (https://www.biu.ac.il/science-and-research)</a></li>
+<li><a href="#מבנה-תוכן-1" class="toc-h2">מבנה תוכן:</a></li>
+<li><a href="#3-תכנים-נוספים-מבר-אילן" class="toc-h2">3. תכנים נוספים מבר-אילן:</a></li>
+<li><a href="#חלק-ג-תוכנית-התאמת-תכנים---מבר-אילן-לטכניון" class="toc-h2">חלק ג: תוכנית התאמת תכנים - מבר-אילן לטכניון</a></li>
+<li><a href="#אסטרטגיה-1-התאמה-לאתר-Welcome2Technion" class="toc-h2">אסטרטגיה 1: התאמה לאתר Welcome2Technion</a></li>
+<li><a href="#מטרה-יצירת-אתר-קליטת-סגל-אקדמי-לבר-אילן" class="toc-h2">מטרה: יצירת אתר קליטת סגל אקדמי לבר-אילן</a></li>
+<li><a href="#אסטרטגיה-2-התאמה-לאתר-Research-Infrastructure" class="toc-h2">אסטרטגיה 2: התאמה לאתר Research Infrastructure</a></li>
+<li><a href="#מטרה-יצירת-אתר-תשתיות-מחקר-לבר-אילן" class="toc-h2">מטרה: יצירת אתר תשתיות מחקר לבר-אילן</a></li>
+<li><a href="#חלק-ד-תוכנית-יישום-מפורטת" class="toc-h2">חלק ד: תוכנית יישום מפורטת</a></li>
+<li><a href="#שלב-1-איסוף-נתונים-נוסף-שבועיים" class="toc-h2">שלב 1: איסוף נתונים נוסף (שבועיים)</a></li>
+<li><a href="#שלב-2-תכנון-אדריכלות-מידע-שבוע" class="toc-h2">שלב 2: תכנון אדריכלות מידע (שבוע)</a></li>
+<li><a href="#שלב-3-פיתוח-תוכן-חודש" class="toc-h2">שלב 3: פיתוח תוכן (חודש)</a></li>
+<li><a href="#שלב-4-פיתוח-טכני-6-שבועות" class="toc-h2">שלב 4: פיתוח טכני (6 שבועות)</a></li>
+<li><a href="#שלב-5-בדיקות-ו-QA-שבועיים" class="toc-h2">שלב 5: בדיקות ו-QA (שבועיים)</a></li>
+<li><a href="#שלב-6-השקה-ותחזוקה-מתמשך" class="toc-h2">שלב 6: השקה ותחזוקה (מתמשך)</a></li>
+<li><a href="#חלק-ה-השוואת-מבנים---טבלת-מיפוי-מלאה" class="toc-h2">חלק ה: השוואת מבנים - טבלת מיפוי מלאה</a></li>
+<li><a href="#מיפוי-11---Welcome2Technion-Welcome2BIU" class="toc-h2">מיפוי 1:1 - Welcome2Technion ↔ Welcome2BIU</a></li>
+<li><a href="#מיפוי-11---RI-Technion-RI-Bar-Ilan" class="toc-h2">מיפוי 1:1 - RI Technion ↔ RI Bar-Ilan</a></li>
+<li><a href="#חלק-ו-המלצות-ייחודיות-לבר-אילן" class="toc-h2">חלק ו: המלצות ייחודיות לבר-אילן</a></li>
+<li><a href="#1-ערך-מוסף-מעבר-לטכניון" class="toc-h2">1. ערך מוסף מעבר לטכניון</a></li>
+<li><a href="#2-סגנון-ותרבות-ארגונית" class="toc-h2">2. סגנון ותרבות ארגונית</a></li>
+<li><a href="#3-אסטרטגיית-תוכן-ייחודית" class="toc-h2">3. אסטרטגיית תוכן ייחודית</a></li>
+<li><a href="#סיכום---צקליסט-יישום" class="toc-h2">סיכום - צ'קליסט יישום</a></li>
+<li><a href="#פאזה-א-הכנה-חודש-1" class="toc-h2">פאזה א: הכנה (חודש 1)</a></li>
+<li><a href="#פאזה-ב-תכנון-חודש-2" class="toc-h2">פאזה ב: תכנון (חודש 2)</a></li>
+<li><a href="#פאזה-ג-פיתוח-תוכן-חודש-3" class="toc-h2">פאזה ג: פיתוח תוכן (חודש 3)</a></li>
+<li><a href="#פאזה-ד-פיתוח-טכני-חודשים-4-5" class="toc-h2">פאזה ד: פיתוח טכני (חודשים 4-5)</a></li>
+<li><a href="#פאזה-ה-בדיקות-חודש-6" class="toc-h2">פאזה ה: בדיקות (חודש 6)</a></li>
+<li><a href="#פאזה-ו-השקה-חודש-7" class="toc-h2">פאזה ו: השקה (חודש 7)</a></li>
+<li><a href="#פאזה-ז-תחזוקה-מתמשך" class="toc-h2">פאזה ז: תחזוקה (מתמשך)</a></li>
+<li><a href="#מקורות" class="toc-h2">מקורות</a></li>
+</ol>
+</nav>
+
+        <main class="content">
+            <h2 id="חלק-א-ניתוח-אתרי-הטכניון">חלק א: ניתוח אתרי הטכניון</h2>
+<h2 id="1-אתר-Welcome2Technion-httpswelcome2technionacil">1. אתר Welcome2Technion (<a href="https://welcome2.technion.ac.il/">https://welcome2.technion.ac.il/</a>)</h2>
+<h2 id="מבנה-היררכי">מבנה היררכי:</h2>
+<p><strong>רמה 1 - מטרת האתר:</strong></p>
+<ul>
+<li>שער כניסה לחברי סגל חדשים ומועמדים לסגל אקדמי</li>
+</ul>
+<p><strong>רמה 2 - תחומי תוכן עיקריים:</strong></p>
+<ul>
+<li>
+<p>תהליך קליטה</p>
+</li>
+<li>
+<p>מענק קליטה</p>
+</li>
+<li>
+<p>הקמת מעבדת מחקר</p>
+</li>
+<li>
+<p>בקשת הצטיידות</p>
+</li>
+<li>
+<p>תהליך הקמת מעבדה</p>
+</li>
+<li>
+<p>תמיכה בתהליך הקליטה</p>
+</li>
+</ul>
+<p><strong>רמה 3 - אלמנטים תומכים:</strong></p>
+<ul>
+<li>
+<p>יצירת קשר</p>
+</li>
+<li>
+<p>סיור באתר</p>
+</li>
+<li>
+<p>מידע שוויוני (לכולן ולכולם)</p>
+</li>
+</ul>
+<h2 id="מאפייני-האתר">מאפייני האתר:</h2>
+<ul>
+<li>
+<p><strong>קהל יעד:</strong> חברי סגל חדשים ומועמדים לסגל</p>
+</li>
+<li>
+<p><strong>פונקציונליות:</strong> מידע וליווי בתהליך קליטה</p>
+</li>
+<li>
+<p><strong>נושאים:</strong> מענקים, מעבדות, תהליכים אדמיניסטרטיביים</p>
+</li>
+<li>
+<p><strong>סגנון:</strong> ממוקד, פונה ישירות למשתמש</p>
+</li>
+</ul>
+<hr />
+<h2 id="2-אתר-Technion-Research-Infrastructure-httpsritechnionacil">2. אתר Technion Research Infrastructure (<a href="https://ri.technion.ac.il/">https://ri.technion.ac.il/</a>)</h2>
+<h2 id="מבנה-היררכי-1">מבנה היררכי:</h2>
+<p><strong>רמה 1 - מטרת האתר:</strong></p>
+<ul>
+<li>גישה למרכזי תשתית המחקר וטכנולוגיות חדישות של הטכניון</li>
+</ul>
+<p><strong>רמה 2 - סוגי משתמשים:</strong></p>
+<ul>
+<li>
+<p>חוקרים בטכניון</p>
+</li>
+<li>
+<p>חוקרים חיצוניים</p>
+</li>
+<li>
+<p>שותפויות עם תעשייה</p>
+</li>
+</ul>
+<p><strong>רמה 3 - תחומי תוכן עיקריים:</strong></p>
+<p><strong>3.1 מידע כללי:</strong></p>
+<ul>
+<li>
+<p>מסר מנהיגות (Executive VP for Research, Executive VP for Innovation)</p>
+</li>
+<li>
+<p>חזון ומשימה</p>
+</li>
+<li>
+<p>מחויבות לשיתוף פעולה עם תעשייה</p>
+</li>
+</ul>
+<p><strong>3.2 משאבים:</strong></p>
+<ul>
+<li>
+<p>מרכזי תשתית מחקר</p>
+</li>
+<li>
+<p>ציוד מדעי חדשני</p>
+</li>
+<li>
+<p>מתודולוגיות זמינות</p>
+</li>
+<li>
+<p>מידע על צוות מקצועי</p>
+</li>
+</ul>
+<p><strong>3.3 תחומי יכולת:</strong></p>
+<ul>
+<li>
+<p>מחקר חומרים בסולמות שונים (אטומי עד אורגניזם שלם)</p>
+</li>
+<li>
+<p>מרכז מחשוב בעל ביצועים גבוהים</p>
+</li>
+<li>
+<p>איסוף וניתוח נתונים</p>
+</li>
+</ul>
+<p><strong>רמה 4 - תכנים דינמיים:</strong></p>
+<p><strong>4.1 חדשות:</strong></p>
+<ul>
+<li>
+<p>ציוד חדש (דוגמה: CytoFLEX LX Flow Cytometer ב-LSE)</p>
+</li>
+<li>
+<p>מיקרוסקופ כוח אטומי (AFM) ב-BCF</p>
+</li>
+</ul>
+<p><strong>4.2 אירועים:</strong></p>
+<ul>
+<li>
+<p>כנסים (דוגמה: 20th Israel Materials Engineering Conference)</p>
+</li>
+<li>
+<p>תאריכים ומיקומים</p>
+</li>
+</ul>
+<h2 id="מאפייני-האתר-1">מאפייני האתר:</h2>
+<ul>
+<li>
+<p><strong>קהל יעד:</strong> חוקרים אקדמיים + תעשייה</p>
+</li>
+<li>
+<p><strong>פונקציונליות:</strong> גישה למשאבים, שיתופי פעולה, חדשנות</p>
+</li>
+<li>
+<p><strong>נושאים:</strong> תשתיות, ציוד, שיתופי פעולה מחקריים</p>
+</li>
+<li>
+<p><strong>סגנון:</strong> מקצועי, טכני, מכוון פעולה</p>
+</li>
+</ul>
+<hr />
+<h2 id="חלק-ב-ניתוח-אתרי-בר-אילן-הרלוונטיים">חלק ב: ניתוח אתרי בר-אילן הרלוונטיים</h2>
+<h2 id="1-אתר-רשות-המחקר-httpsresearchbiuacilhe">1. אתר רשות המחקר (<a href="https://research.biu.ac.il/he">https://research.biu.ac.il/he</a>)</h2>
+<h2 id="מבנה-תוכן">מבנה תוכן:</h2>
+<ul>
+<li>
+<p><strong>מטרה:</strong> קידום חדשנות ומצוינות מחקרית</p>
+</li>
+<li>
+<p><strong>שירותים:</strong> ליווי חוקרים בכל שלבי המענקים</p>
+</li>
+<li>
+<p><strong>תמיכה:</strong> עבודה עם גופי מימון לפי מיקום גיאוגרפי</p>
+</li>
+<li>
+<p><strong>משאבים:</strong> נהלים, הנחיות, טפסים, פרטי קשר</p>
+</li>
+</ul>
+<h2 id="2-אתר-מדע-ומחקר-httpswwwbiuacilscience-and-research">2. אתר מדע ומחקר (<a href="https://www.biu.ac.il/science-and-research">https://www.biu.ac.il/science-and-research</a>)</h2>
+<h2 id="מבנה-תוכן-1">מבנה תוכן:</h2>
+<p><strong>תחומי מחקר:</strong></p>
+<ul>
+<li>
+<p>ננוטכנולוגיה</p>
+</li>
+<li>
+<p>רפואה</p>
+</li>
+<li>
+<p>רשתות וסייבר</p>
+</li>
+<li>
+<p>ארכיאולוגיה</p>
+</li>
+<li>
+<p>משפטים</p>
+</li>
+<li>
+<p>פסיכולוגיה</p>
+</li>
+<li>
+<p>הנדסה</p>
+</li>
+<li>
+<p>פיזיקה</p>
+</li>
+<li>
+<p>מדעי המחשב</p>
+</li>
+<li>
+<p>מדעי היהדות</p>
+</li>
+</ul>
+<p><strong>מחקר במספרים:</strong></p>
+<ul>
+<li>
+<p>119 מכוני מחקר</p>
+</li>
+<li>
+<p>21,200 סטודנטים</p>
+</li>
+<li>
+<p>101 שיתופי פעולה בינלאומיים</p>
+</li>
+<li>
+<p>63 מענקי ISF תשפ"ה</p>
+</li>
+<li>
+<p>834 חוקרים בכירים</p>
+</li>
+</ul>
+<p><strong>גופים:</strong></p>
+<ul>
+<li>
+<p>רשות המחקר</p>
+</li>
+<li>
+<p>ביראד (חברת מסחור)</p>
+</li>
+</ul>
+<h2 id="3-תכנים-נוספים-מבר-אילן">3. תכנים נוספים מבר-אילן:</h2>
+<p><strong>קליטת חוקרים חדשים:</strong></p>
+<ul>
+<li>
+<p>תוכנית לאומית להחזרת מדענים</p>
+</li>
+<li>
+<p>מעבדות מתקדמות</p>
+</li>
+<li>
+<p>תמיכה במענקי מחקר</p>
+</li>
+<li>
+<p>שיתופי פעולה (דוגמה: Health Tech Valley עם שיבא)</p>
+</li>
+</ul>
+<p><strong>תחומי התרחבות:</strong></p>
+<ul>
+<li>
+<p>Bio-Convergence (רפואה + מדע)</p>
+</li>
+<li>
+<p>מחקר קוונטי (פיזיקה)</p>
+</li>
+<li>
+<p>מחקר אנרגיה (כימיה)</p>
+</li>
+<li>
+<p>בינוי מלאכותי ורובוטיקה</p>
+</li>
+<li>
+<p>AI וסטטיסטיקה</p>
+</li>
+</ul>
+<hr />
+<h2 id="חלק-ג-תוכנית-התאמת-תכנים---מבר-אילן-לטכניון">חלק ג: תוכנית התאמת תכנים - מבר-אילן לטכניון</h2>
+<h2 id="אסטרטגיה-1-התאמה-לאתר-Welcome2Technion">אסטרטגיה 1: התאמה לאתר Welcome2Technion</h2>
+<h2 id="מטרה-יצירת-אתר-קליטת-סגל-אקדמי-לבר-אילן">מטרה: יצירת אתר קליטת סגל אקדמי לבר-אילן</h2>
+<p><strong>שלב 1: מיפוי תכנים מבר-אילן לשימוש</strong></p>
+<table>
+<thead>
+<tr>
+<th>קטגוריה בטכניון</th>
+<th>תוכן מבר-אילן לשימוש</th>
+<th>מקור</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>תהליך קליטה</strong></td>
+<td>תוכנית החזרת מדענים לישראל (167 מיליון ₪)</td>
+<td>מאמר קליטת חוקרים</td>
+</tr>
+<tr>
+<td><strong>מענק קליטה</strong></td>
+<td>מענקי ISF, ERC, תמיכת רשות המחקר</td>
+<td>רשות המחקר</td>
+</tr>
+<tr>
+<td><strong>הקמת מעבדות</strong></td>
+<td>מעבדות ננוטכנולוגיה, מעבדות Health Tech Valley</td>
+<td>מחקר בר-אילן</td>
+</tr>
+<tr>
+<td><strong>תמיכה מנהלית</strong></td>
+<td>צוות רשות המחקר לפי אזורים גיאוגרפיים</td>
+<td>רשות המחקר</td>
+</tr>
+<tr>
+<td><strong>שיתופי פעולה</strong></td>
+<td>101 שיתופי פעולה בינלאומיים</td>
+<td>נתונים סטטיסטיים</td>
+</tr>
+</tbody>
+</table>
+<p><strong>שלב 2: מבנה מוצע לאתר בר-אילן</strong><br />
+'דף בית: "ברוכים הבאים לסגל בר-אילן"</p>
+<div class="tree-structure">
+<pre dir="rtl">│
+├── תהליך הקליטה
+│   ├── שלבי הקליטה
+│   ├── לוח זמנים
+│   └── אנשי קשר
+│
+├── מענקי קליטה
+│   ├── מענקי ISF
+│   ├── מענקי ERC
+│   ├── תמיכה ממשלתית
+│   └── הקלות בעומס הוראה
+│
+├── הקמת מעבדת מחקר
+│   ├── מרכז הננוטכנולוגיה
+│   ├── מעבדות Bio-Convergence
+│   ├──מרכז בשיבא (Health Tech Valley)
+│   └── תהליך הקמה שלב אחר שלב
+│
+├── שירותי תמיכה
+│   ├── רשות המחקר - צוות לפי אזורים
+│   ├── ביראד - מסחור מחקר
+│   ├── שותפויות עם תעשייה
+│   └── שיתופי פעולה בינלאומיים
+│
+└── משאבים
+    ├── טפסים ונהלים
+    ├── פרטי קשר
+    └── שאלות נפוצות</pre>
+</div>
+
+<p>'</p>
+<p><strong>שלב 3: תכנים ספציפיים לכתיבה</strong></p>
+<ol>
+<li>
+<p><strong>דף פתיחה:</strong></p>
+<ul>
+<li>
+<p>"בר-אילן מברכת את חברות וחברי הסגל החדשים"</p>
+</li>
+<li>
+<p>דגש על תוכנית החזרת 100 חוקרים חדשים</p>
+</li>
+<li>
+<p>הזכרת תחומי מחקר מובילים (ננו, רפואה, AI, קוונטום)</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>מסר מנהיגות:</strong></p>
+<ul>
+<li>
+<p>מסר מסגנית הנשיא למחקר</p>
+</li>
+<li>
+<p>חזון: "משפיעים על המחר, היום"</p>
+</li>
+<li>
+<p>התחייבות למצוינות ושיתופי פעולה</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>מענקים:</strong></p>
+<ul>
+<li>
+<p>הסבר על תמיכת רשות המחקר בהגשת מענקים</p>
+</li>
+<li>
+<p>נתוני הצלחה: 63 מענקי ISF בשנה אחת</p>
+</li>
+<li>
+<p>הקלות בעומס הוראה למגישים/זוכי ERC</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>תשתיות:</strong></p>
+<ul>
+<li>
+<p>119 מכוני מחקר</p>
+</li>
+<li>
+<p>300 מעבדות</p>
+</li>
+<li>
+<p>מרכז הננוטכנולוגיה (הגדול בישראל)</p>
+</li>
+<li>
+<p>מעבדה אב-טיפוס למשרד האנרגיה</p>
+</li>
+</ul>
+</li>
+</ol>
+<hr />
+<h2 id="אסטרטגיה-2-התאמה-לאתר-Research-Infrastructure">אסטרטגיה 2: התאמה לאתר Research Infrastructure</h2>
+<h2 id="מטרה-יצירת-אתר-תשתיות-מחקר-לבר-אילן">מטרה: יצירת אתר תשתיות מחקר לבר-אילן</h2>
+<p><strong>שלב 1: מיפוי תכנים מבר-אילן</strong></p>
+<table>
+<thead>
+<tr>
+<th>קטגוריה בטכניון</th>
+<th>תוכן מבר-אילן לשימוש</th>
+<th>מקור</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>מרכזי תשתית</strong></td>
+<td>119 מכוני מחקר, 300 מעבדות</td>
+<td>נתוני בר-אילן</td>
+</tr>
+<tr>
+<td><strong>ציוד מתקדם</strong></td>
+<td>מרכז ננוטכנולוגיה, מעבדת אב-טיפוס אנרגיה</td>
+<td>מידע על תשתיות</td>
+</tr>
+<tr>
+<td><strong>תחומי יכולת</strong></td>
+<td>ננו, Bio-Convergence, קוונטום, AI, אנרגיה</td>
+<td>תחומי מחקר</td>
+</tr>
+<tr>
+<td><strong>שיתופי פעולה</strong></td>
+<td>Health Tech Valley, 101 שיתופי פעולה בינ"ל</td>
+<td>נתונים</td>
+</tr>
+<tr>
+<td><strong>גישה לחוקרים</strong></td>
+<td>חוקרי בר-אילן + חיצוניים + תעשייה</td>
+<td>מודל שירות</td>
+</tr>
+</tbody>
+</table>
+<p><strong>שלב 2: מבנה מוצע לאתר תשתיות בר-אילן</strong></p>
+<p>text</p>
+<p>`דף בית: "תשתיות המחקר של בר-אילן"</p>
+<div class="tree-structure">
+<pre dir="rtl">│
+├── מסר מנהיגות
+│   ├── מסגנית הנשיא למחקר
+│   └── סגנית הנשיא לקשרי תעשייה
+│
+├── מרכזי תשתית (119)
+│   ├── מרכז ננוטכנולוגיה וחומרים מתקדמים
+│   ├── מכון למדעי המוח (Gonda)
+│   ├── מרכז אנרגיה
+│   ├── מרכז סייבר וקריפטוגרפיה
+│   ├── מרכז Data Science ו-AI
+│   ├── מעבדות Bio-Convergence
+│   └── [לינקים ל-117 מרכזים נוספים]
+│
+├── ציוד ומתודולוגיות
+│   ├── מיקרוסקופיה ואפיון חומרים
+│   ├── ציוד ננו-טכנולוגי
+│   ├── מעבדות ביו-רפואיות
+│   ├── מחשוב עתיר ביצועים
+│   └── מעבדת אב-טיפוס אנרגיה
+│
+├── שיתופי פעולה
+│   ├── גישה לחוקרי בר-אילן
+│   ├── גישה לחוקרים חיצוניים
+│   ├── שותפויות תעשייה
+│   ├── Health Tech Valley (שיתוף עם שיבא)
+│   └── 101 שיתופי פעולה בינלאומיים
+│
+├── חדשות ואירועים
+│   ├── ציוד חדש במרכזים
+│   ├── כנסים ואירועים
+│   └── פרסומים משותפים
+│
+└── צור קשר
+    ├── מנהלי מרכזים
+    ├── צוות מקצוע
+    └── טפסי בקשה לגישה
+</pre>
+</div>
+
+<p>`</p>
+<p><strong>שלב 3: תכנים ספציפיים לכתיבה</strong></p>
+<ol>
+<li>
+<p><strong>דף פתיחה:</strong></p>
+<ul>
+<li>
+<p>"ברוכים הבאים לאתר תשתיות המחקר של אוניברסיטת בר-אילן"</p>
+</li>
+<li>
+<p>"119 מכוני מחקר, 300 מעבדות, טכנולוגיות מובילות עולם"</p>
+</li>
+<li>
+<p>"גישה לחוקרים מבר-אילן, חוקרים חיצוניים ושותפות עם תעשייה"</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>מסרים מנהיגות:</strong></p>
+<p><div class="leadership-card"><div class="leadership-photo"><img src="images/yaron_shev_tal.png" alt="ירון שב-טל"><span class="leadership-name">פרופ׳ ירון שב-טל</span><span class="leadership-title">סגן הנשיא למחקר</span></div><div class="leadership-content"><strong>מסגן הנשיא למחקר:</strong></p>
+<blockquote>
+<p>"בר-אילן מחויבת לאפשר ביצוע מחקר בכל תחומי המדע וההנדסה ברמות הגבוהות ביותר. לשם כך, אנו משקיעים ברציפות במרכזי תשתית המכילים ציוד מדעי מתקדם. 119 מרכזי התשתית שלנו מאפשרים לחוקרים לחקור תכונות חומר במגוון רחב של סולמות, מהאטומי ועד האורגניזם השלם. המרכזים מופעלים על-ידי צוות מדעי מצוין שלא רק מתחזק את הציוד, אלא גם מסייע בתכנון ניסויים ובניתוח תוצאות."</p>
+</blockquote></div></div>
+<p></div></div><div class="leadership-card"><div class="leadership-photo"><img src="images/zeev_zalesky.png" alt="זאב זלבסקי"><span class="leadership-name">פרופ׳ זאב זלבסקי</span><span class="leadership-title">סגן הנשיא לקשרי תעשייה</span></div><div class="leadership-content"><strong>סגן הנשיא לקשרי תעשייה:</strong></p>
+<blockquote>
+<p>"בר-אילן מחויבת לקידום שיתופי פעולה עם תעשייה, חיוניים להנעת חדשנות ולתרגום מחקר לפתרונות מעשיים. אנו משקיעים ברציפות במרכזי תשתית המצוידים במכשור מדעי מתקדם. באמצעות שותפות עם תעשייה, אנו מבטיחים שהמחקר שלנו מתמודד עם אתגרים בעולם האמיתי ויוצר השפעות מוחשיות."</p>
+</blockquote></div></div>
+</li>
+<li>
+<p><strong>תיאור מרכזים מרכזיים:</strong></p>
+<p><strong>מרכז הננוטכנולוגיה וחומרים מתקדמים:</strong></p>
+<ul>
+<li>
+<p>הגדול בישראל</p>
+</li>
+<li>
+<p>תחומי מחקר: ננו-חומרים, ביו-רפואה, אנרגיה, אלקטרו-מגנטיות, קלינטק, פוטוניקה, קוונטום, ביוקונברג'נס</p>
+</li>
+<li>
+<p>ציוד: [לפרט לפי נתונים זמינים]</p>
+</li>
+</ul>
+<p><strong>מעבדת אב-טיפוס למשרד האנרגיה:</strong></p>
+<ul>
+<li>
+<p>האוניברסיטה היחידה בישראל עם מעבדת אב-טיפוס</p>
+</li>
+<li>
+<p>בדיקת מוצרי פיתוח מהאוניברסיטה ומוסדות אחרים</p>
+</li>
+<li>
+<p>מאפשרת פיתוח תעשייתי</p>
+</li>
+</ul>
+<p><strong>Health Tech Valley:</strong></p>
+<ul>
+<li>
+<p>שיתוף פעולה עם בית החולים שיבא</p>
+</li>
+<li>
+<p>בניין חדש ליד קמפוס שיבא</p>
+</li>
+<li>
+<p>גישה ל-10 מעבדות ניסוי ו-5 מעבדות ביואינפורמטיקה</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>חדשות לדוגמה:</strong></p>
+<ul>
+<li>
+<p>"חדש במרכז הננוטכנולוגיה - [ציוד ספציפי]"</p>
+</li>
+<li>
+<p>"מרכז האנרגיה חנך מעבדת אב-טיפוס חדשה"</p>
+</li>
+<li>
+<p>"שיתוף פעולה בינלאומי חדש עם [אוניברסיטה]"</p>
+</li>
+</ul>
+</li>
+</ol>
+<hr />
+<h2 id="חלק-ד-תוכנית-יישום-מפורטת">חלק ד: תוכנית יישום מפורטת</h2>
+<h2 id="שלב-1-איסוף-נתונים-נוסף-שבועיים">שלב 1: איסוף נתונים נוסף (שבועיים)</h2>
+<p><strong>פעולות נדרשות:</strong></p>
+<ol>
+<li>
+<p><strong>מיפוי מפורט של 119 מכוני המחקר:</strong></p>
+<ul>
+<li>
+<p>שם המכון/מרכז</p>
+</li>
+<li>
+<p>ראש המכון</p>
+</li>
+<li>
+<p>תחומי התמחות</p>
+</li>
+<li>
+<p>ציוד עיקרי</p>
+</li>
+<li>
+<p>שירותים זמינים</p>
+</li>
+<li>
+<p>פרטי קשר</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>תיעוד תהליכי קליטה קיימים:</strong></p>
+<ul>
+<li>
+<p>שיחות עם רשות המחקר</p>
+</li>
+<li>
+<p>נהלים קיימים</p>
+</li>
+<li>
+<p>טפסים בשימוש</p>
+</li>
+<li>
+<p>לוחות זמנים</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>צילום/איסוף חומרים ויזואליים:</strong></p>
+<ul>
+<li>
+<p>תמונות מעבדות</p>
+</li>
+<li>
+<p>תמונות ציוד</p>
+</li>
+<li>
+<p>תמונות חוקרים</p>
+</li>
+<li>
+<p>לוגואים וברנדינג</p>
+</li>
+</ul>
+</li>
+</ol>
+<h2 id="שלב-2-תכנון-אדריכלות-מידע-שבוע">שלב 2: תכנון אדריכלות מידע (שבוע)</h2>
+<p><strong>מבנה טכני:</strong></p>
+<p>text</p>
+<p>`Platform: WordPress / Drupal / Custom CMS</p>
+<div class="tree-structure">
+<pre dir="rtl">│
+├── Frontend
+│   ├── עמוד בית מרכזי
+│   ├── ניווט מרכזי
+│   ├── חיפוש מתקדם (לפי תחום/ציוד/שירות)
+│   └── תצוגה רספונסיבית
+│
+├── Backend
+│   ├── ניהול תוכן
+│   ├── מאגר מרכזי המחקר (database)
+│   ├── מערכת חדשות ואירועים
+│   └── ניהול משתמשים
+│
+└── Integration
+    ├── CRIS (Current Research Information System)
+    ├── מערכות בר-אילן קיימות
+    └── Google Analytics
+</pre>
+</div>
+
+<p>`</p>
+<h2 id="שלב-3-פיתוח-תוכן-חודש">שלב 3: פיתוח תוכן (חודש)</h2>
+<p><strong>חלוקת משימות:</strong></p>
+<ol>
+<li>
+<p><strong>צוות כתיבה:</strong></p>
+<ul>
+<li>
+<p>תוכן דף הבית (עברית + אנגלית)</p>
+</li>
+<li>
+<p>תיאור 10 מרכזי תשתית מרכזיים (מפורט)</p>
+</li>
+<li>
+<p>תיאור קצר של 109 מרכזים נוספים</p>
+</li>
+<li>
+<p>עמודי משנה (about, contact, FAQ)</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>צוות תרגום:</strong></p>
+<ul>
+<li>
+<p>תרגום מעברית לאנגלית</p>
+</li>
+<li>
+<p>בדיקת מינוחים טכניים</p>
+</li>
+<li>
+<p>התאמה תרבותית</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>צוות עיצוב:</strong></p>
+<ul>
+<li>
+<p>עיצוב ממשק משתמש (UI)</p>
+</li>
+<li>
+<p>חווית משתמש (UX)</p>
+</li>
+<li>
+<p>אינפוגרפיקה</p>
+</li>
+<li>
+<p>ברנדינג עקבי</p>
+</li>
+</ul>
+</li>
+</ol>
+<h2 id="שלב-4-פיתוח-טכני-6-שבועות">שלב 4: פיתוח טכני (6 שבועות)</h2>
+<p><strong>מיילסטונים:</strong></p>
+<ol>
+<li>
+<p><strong>שבועות 1-2:</strong> הקמת סביבת פיתוח</p>
+</li>
+<li>
+<p><strong>שבועות 3-4:</strong> פיתוח דפי ליבה</p>
+</li>
+<li>
+<p><strong>שבועות 5-6:</strong> אינטגרציה ובדיקות</p>
+</li>
+</ol>
+<h2 id="שלב-5-בדיקות-ו-QA-שבועיים">שלב 5: בדיקות ו-QA (שבועיים)</h2>
+<p><strong>סוגי בדיקות:</strong></p>
+<ol>
+<li>
+<p>Usability testing עם משתמשים ממוקדים</p>
+</li>
+<li>
+<p>בדיקות נגישות (WCAG 2.1)</p>
+</li>
+<li>
+<p>בדיקות רספונסיביות (מובייל/טאבלט/דסקטופ)</p>
+</li>
+<li>
+<p>בדיקות ביצועים (page load speed)</p>
+</li>
+</ol>
+<h2 id="שלב-6-השקה-ותחזוקה-מתמשך">שלב 6: השקה ותחזוקה (מתמשך)</h2>
+<p><strong>פעולות השקה:</strong></p>
+<ol>
+<li>
+<p>הכשרת צוות לניהול תוכן</p>
+</li>
+<li>
+<p>הקמת פרוטוקול עדכון תוכן שוטף</p>
+</li>
+<li>
+<p>הגדרת KPIs למעקב</p>
+</li>
+<li>
+<p>תוכנית שיווק ופרסום</p>
+</li>
+</ol>
+<hr />
+<h2 id="חלק-ה-השוואת-מבנים---טבלת-מיפוי-מלאה">חלק ה: השוואת מבנים - טבלת מיפוי מלאה</h2>
+<h2 id="מיפוי-11---Welcome2Technion-Welcome2BIU">מיפוי 1:1 - Welcome2Technion ↔ Welcome2BIU</h2>
+<table>
+<thead>
+<tr>
+<th>קטגוריה</th>
+<th>טכניון</th>
+<th>בר-אילן</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>קהל יעד</strong></td>
+<td>חברי סגל חדשים ומועמדים</td>
+<td>חברי סגל חדשים ומועמדים</td>
+</tr>
+<tr>
+<td><strong>מסר פתיחה</strong></td>
+<td>"שער הכניסה לטכניון"</td>
+<td>"ברוכים הבאים לסגל בר-אילן"</td>
+</tr>
+<tr>
+<td><strong>מטרה עיקרית</strong></td>
+<td>הקלת תהליך קליטה</td>
+<td>הקלת תהליך קליטה + הדגשת תוכנית החזרת מדענים</td>
+</tr>
+<tr>
+<td><strong>מענקים</strong></td>
+<td>מענק קליטה</td>
+<td>ISF, ERC, תמיכה ממשלתית (167 מיליון ₪)</td>
+</tr>
+<tr>
+<td><strong>מעבדות</strong></td>
+<td>הקמת מעבדה</td>
+<td>300 מעבדות, מרכז ננו, Health Tech Valley</td>
+</tr>
+<tr>
+<td><strong>תמיכה</strong></td>
+<td>תהליך ההקמה, צרכים</td>
+<td>רשות המחקר - צוות מקצועי לפי גיאוגרפיה</td>
+</tr>
+<tr>
+<td><strong>צעדים הבאים</strong></td>
+<td>יצירת קשר, סיור באתר</td>
+<td>יצירת קשר, ביקור במעבדות, פגישה עם רשות</td>
+</tr>
+</tbody>
+</table>
+<h2 id="מיפוי-11---RI-Technion-RI-Bar-Ilan">מיפוי 1:1 - RI Technion ↔ RI Bar-Ilan</h2>
+<table>
+<thead>
+<tr>
+<th>קטגוריה</th>
+<th>טכניון</th>
+<th>בר-אילן</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>קהל יעד</strong></td>
+<td>חוקרים (פנימי+חיצוני) + תעשייה</td>
+<td>חוקרים (פנימי+חיצוני) + תעשייה</td>
+</tr>
+<tr>
+<td><strong>מסרי מנהיגות</strong></td>
+<td>VP Research + VP Innovation</td>
+<td>סגנית הנשיא למחקר + קשרי תעשייה</td>
+</tr>
+<tr>
+<td><strong>מספר מרכזים</strong></td>
+<td>[לא צוין במפורש]</td>
+<td>119 מכוני מחקר</td>
+</tr>
+<tr>
+<td><strong>מספר מעבדות</strong></td>
+<td>[לא צוין]</td>
+<td>300 מעבדות</td>
+</tr>
+<tr>
+<td><strong>יכולות ליבה</strong></td>
+<td>חומרים בסולמות שונים, HPC</td>
+<td>ננו, Bio-Convergence, קוונטום, אנרגיה, AI</td>
+</tr>
+<tr>
+<td><strong>שיתופי פעולה בינ"ל</strong></td>
+<td>[לא צוין במפורש]</td>
+<td>101 הסכמי שיתוף פעולה</td>
+</tr>
+<tr>
+<td><strong>מסחור</strong></td>
+<td>[לא מוזכר באתר זה]</td>
+<td>ביראד - חברת מסחור</td>
+</tr>
+<tr>
+<td><strong>חדשות</strong></td>
+<td>ציוד חדש (Flow Cytometer, AFM)</td>
+<td>[לפתח תוכן דומה]</td>
+</tr>
+<tr>
+<td><strong>אירועים</strong></td>
+<td>כנסים (Materials Engineering Conf)</td>
+<td>[לפתח לוח אירועים]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="חלק-ו-המלצות-ייחודיות-לבר-אילן">חלק ו: המלצות ייחודיות לבר-אילן</h2>
+<h2 id="1-ערך-מוסף-מעבר-לטכניון">1. ערך מוסף מעבר לטכניון</h2>
+<p>בר-אילן יכולה להוסיף אלמנטים שאינם קיימים בטכניון:</p>
+<p><strong>א. נתונים כמותיים בולטים:</strong></p>
+<ul>
+<li>
+<p>"119 מכוני מחקר - המספר הגבוה ביותר באוניברסיטה ישראלית"</p>
+</li>
+<li>
+<p>"834 חוקרים בכירים"</p>
+</li>
+<li>
+<p>"63 זוכי מענקי ISF בשנה אחת"</p>
+</li>
+</ul>
+<p><strong>ב. תחומים ייחודיים:</strong></p>
+<ul>
+<li>
+<p>Bio-Convergence (שילוב רב-תחומי ייחודי)</p>
+</li>
+<li>
+<p>מדעי היהדות (ייחודי לבר-אילן)</p>
+</li>
+<li>
+<p>שילוב מחקר עם ערכים יהודיים</p>
+</li>
+</ul>
+<p><strong>ג. שותפויות ייחודיות:</strong></p>
+<ul>
+<li>
+<p>Health Tech Valley עם שיבא</p>
+</li>
+<li>
+<p>מעבדת אב-טיפוס עם משרד האנרגיה (הייחודית בישראל)</p>
+</li>
+</ul>
+<h2 id="2-סגנון-ותרבות-ארגונית">2. סגנון ותרבות ארגונית</h2>
+<p><strong>טכניון:</strong> טכנולוגי, הנדסי, ממוקד<br />
+<strong>בר-אילן:</strong> רב-תחומי יותר, הומניסטי + מדעי, ערכי</p>
+<p><strong>התאמת הסגנון:</strong></p>
+<ul>
+<li>
+<p>הוסף הדגשות על מחקר הומניסטי ומדעי גם יחד</p>
+</li>
+<li>
+<p>הדגש את הגישה הרב-תחומית</p>
+</li>
+<li>
+<p>שלב אלמנטים של ערכים וחזון (לא רק טכנולוגיה)</p>
+</li>
+</ul>
+<h2 id="3-אסטרטגיית-תוכן-ייחודית">3. אסטרטגיית תוכן ייחודית</h2>
+<p><strong>עקרונות:</strong></p>
+<ol>
+<li>
+<p><strong>Story-telling:</strong> ספר סיפורי הצלחה של חוקרים שחזרו לישראל</p>
+</li>
+<li>
+<p><strong>Data visualization:</strong> אינפוגרפיקות של 119 המכונים, התפלגות תחומית</p>
+</li>
+<li>
+<p><strong>Video content:</strong> סיורים וירטואליים במעבדות מרכזיות</p>
+</li>
+<li>
+<p><strong>Testimonials:</strong> עדויות של חוקרים חדשים על תהליך הקליטה</p>
+</li>
+</ol>
+<hr />
+<h2 id="סיכום---צקליסט-יישום">סיכום - צ'קליסט יישום</h2>
+<h2 id="פאזה-א-הכנה-חודש-1">פאזה א: הכנה (חודש 1)</h2>
+<ul>
+<li>
+<div class="task-list-item"><input type="checkbox" id="fbdbb30c"  onclick="saveCheckbox(this)"><label for="fbdbb30c">אישור תקציב ומשאבים</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="69062363"  onclick="saveCheckbox(this)"><label for="69062363">הקמת צוות פרויקט</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="7d5191f5"  onclick="saveCheckbox(this)"><label for="7d5191f5">איסוף נתונים מלא על 119 המכונים</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="4f762cef"  onclick="saveCheckbox(this)"><label for="4f762cef">ראיונות עם רשות המחקר</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="e0937477"  onclick="saveCheckbox(this)"><label for="e0937477">בחירת פלטפורמה טכנית</label></div>
+</li>
+</ul>
+<h2 id="פאזה-ב-תכנון-חודש-2">פאזה ב: תכנון (חודש 2)</h2>
+<ul>
+<li>
+<div class="task-list-item"><input type="checkbox" id="415e5959"  onclick="saveCheckbox(this)"><label for="415e5959">אדריכלות מידע מלאה</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="3f8a0593"  onclick="saveCheckbox(this)"><label for="3f8a0593">Wireframes לכל דף</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="e44ed54b"  onclick="saveCheckbox(this)"><label for="e44ed54b">תוכנית תוכן מפורטת (content calendar)</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="8c9f0b96"  onclick="saveCheckbox(this)"><label for="8c9f0b96">עיצוב UI/UX</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="4c6706dc"  onclick="saveCheckbox(this)"><label for="4c6706dc">הגדרת תהליכי עבודה</label></div>
+</li>
+</ul>
+<h2 id="פאזה-ג-פיתוח-תוכן-חודש-3">פאזה ג: פיתוח תוכן (חודש 3)</h2>
+<ul>
+<li>
+<div class="task-list-item"><input type="checkbox" id="141899b0"  onclick="saveCheckbox(this)"><label for="141899b0">כתיבת כל התכנים (עברית)</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="7b9d8a0c"  onclick="saveCheckbox(this)"><label for="7b9d8a0c">תרגום לאנגלית</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="deada54a"  onclick="saveCheckbox(this)"><label for="deada54a">איסוף חומרים ויזואליים</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="58242a67"  onclick="saveCheckbox(this)"><label for="58242a67">יצירת אינפוגרפיקות</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="ccd0c919"  onclick="saveCheckbox(this)"><label for="ccd0c919">הפקת סרטונים (אופציונלי)</label></div>
+</li>
+</ul>
+<h2 id="פאזה-ד-פיתוח-טכני-חודשים-4-5">פאזה ד: פיתוח טכני (חודשים 4-5)</h2>
+<ul>
+<li>
+<div class="task-list-item"><input type="checkbox" id="1cce2200"  onclick="saveCheckbox(this)"><label for="1cce2200">הקמת סביבת פיתוח</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="1d826d29"  onclick="saveCheckbox(this)"><label for="1d826d29">פיתוח דפי ליבה</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="c9448038"  onclick="saveCheckbox(this)"><label for="c9448038">מאגר נתונים מרכזי מחקר</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="c58aa02d"  onclick="saveCheckbox(this)"><label for="c58aa02d">מערכת חיפוש</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="49fbd642"  onclick="saveCheckbox(this)"><label for="49fbd642">אינטגרציה עם מערכות קיימות</label></div>
+</li>
+</ul>
+<h2 id="פאזה-ה-בדיקות-חודש-6">פאזה ה: בדיקות (חודש 6)</h2>
+<ul>
+<li>
+<div class="task-list-item"><input type="checkbox" id="915683b6"  onclick="saveCheckbox(this)"><label for="915683b6">Usability testing</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="83f73177"  onclick="saveCheckbox(this)"><label for="83f73177">בדיקות נגישות</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="cd965ad3"  onclick="saveCheckbox(this)"><label for="cd965ad3">בדיקות ביצועים</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="b86a8ae0"  onclick="saveCheckbox(this)"><label for="b86a8ae0">תיקון באגים</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="23c54cd4"  onclick="saveCheckbox(this)"><label for="23c54cd4">אופטימיזציה</label></div>
+</li>
+</ul>
+<h2 id="פאזה-ו-השקה-חודש-7">פאזה ו: השקה (חודש 7)</h2>
+<ul>
+<li>
+<div class="task-list-item"><input type="checkbox" id="cb0a8521"  onclick="saveCheckbox(this)"><label for="cb0a8521">הכשרת צוות</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="6c21f4ce"  onclick="saveCheckbox(this)"><label for="6c21f4ce">הטמעת פרוטוקולי עדכון</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="a35f38bf"  onclick="saveCheckbox(this)"><label for="a35f38bf">השקה רכה (soft launch)</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="5fbb93be"  onclick="saveCheckbox(this)"><label for="5fbb93be">איסוף פידבק</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="cb89f983"  onclick="saveCheckbox(this)"><label for="cb89f983">השקה רשמית</label></div>
+</li>
+</ul>
+<h2 id="פאזה-ז-תחזוקה-מתמשך">פאזה ז: תחזוקה (מתמשך)</h2>
+<ul>
+<li>
+<div class="task-list-item"><input type="checkbox" id="99e7ccc7"  onclick="saveCheckbox(this)"><label for="99e7ccc7">עדכוני תוכן חודשיים</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="704102fe"  onclick="saveCheckbox(this)"><label for="704102fe">מעקב אחר KPIs</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="1692d6c3"  onclick="saveCheckbox(this)"><label for="1692d6c3">שיפורים מתמשכים</label></div>
+</li>
+<li>
+<div class="task-list-item"><input type="checkbox" id="3fc88c9f"  onclick="saveCheckbox(this)"><label for="3fc88c9f">הוספת תכונות חדשות</label></div>
+</li>
+</ul>
+<hr />
+<p><strong>סיכום:</strong> התוכנית המוצעת מאפשרת לבר-אילן ליצור שני אתרים מקבילים לאתרי הטכניון, תוך שמירה על המבנה והגישה המוצלחים של הטכניון, אך עם תכנים, נתונים וייחודיות של בר-אילן. היתרון המרכזי הוא שבר-אילן כבר יש את כל הנתונים, המשאבים והתשתיות - רק צריך לארגן אותם באופן דומה למבנה הברור והנגיש של הטכניון.</p>
+<h2 id="מקורות">מקורות</h2>
+<p><a href="https://welcome2.technion.ac.il/">Technion Welcome2</a> <a href="https://ri.technion.ac.il/">Technion RI</a> <a href="https://research.biu.ac.il/he">רשות המחקר BIU</a> <a href="https://www.biu.ac.il/science-and-research">מדע ומחקר BIU</a> <a href="https://cris.biu.ac.il">CRIS BIU</a> <a href="https://www.biu.ac.il/en/article/581760">קליטת חוקרים BIU</a></p>
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-logo">
+            <img src="images/main_neg.png" alt="אוניברסיטת בר-אילן">
+        </div>
+        <p>© 2026 אוניברסיטת בר-אילן — רשות המחקר | נוצר אוטומטית מתוכנית אסטרטגית</p>
+        <p>
+            <a href="https://research.biu.ac.il/he" target="_blank">רשות המחקר</a> · 
+            <a href="https://www.biu.ac.il/science-and-research" target="_blank">מדע ומחקר</a> · 
+            <a href="https://cris.biu.ac.il" target="_blank">CRIS</a>
+        </p>
+    </footer>
+
+    <button class="toc-toggle" id="toc-toggle" aria-label="תוכן עניינים">☰</button>
+
+    <script>
+        // Checkbox persistence
+        function saveCheckbox(cb) {
+            localStorage.setItem(cb.id, cb.checked);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Restore checkboxes
+            document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+                const saved = localStorage.getItem(cb.id);
+                if (saved !== null) cb.checked = (saved === 'true');
+            });
+
+            // TOC toggle for mobile
+            const tocToggle = document.getElementById('toc-toggle');
+            const tocPanel = document.getElementById('toc-panel');
+            if (tocToggle && tocPanel) {
+                tocToggle.addEventListener('click', () => {
+                    tocPanel.classList.toggle('open');
+                    tocToggle.textContent = tocPanel.classList.contains('open') ? '✕' : '☰';
+                });
+                tocPanel.querySelectorAll('a').forEach(a => {
+                    a.addEventListener('click', () => {
+                        tocPanel.classList.remove('open');
+                        tocToggle.textContent = '☰';
+                    });
+                });
+            }
+
+            // Active TOC highlighting on scroll
+            const headings = document.querySelectorAll('h2[id], h3[id]');
+            const tocLinks = document.querySelectorAll('.toc-panel a');
+            
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        tocLinks.forEach(link => {
+                            link.style.fontWeight = '';
+                            link.style.color = '';
+                        });
+                        const activeLink = document.querySelector(`.toc-panel a[href="#${entry.target.id}"]`);
+                        if (activeLink) {
+                            activeLink.style.fontWeight = '700';
+                            activeLink.style.color = '#006747';
+                        }
+                    }
+                });
+            }, { rootMargin: '-20% 0px -70% 0px' });
+
+            headings.forEach(h => observer.observe(h));
+        });
+    </script>
+</body>
+</html>
